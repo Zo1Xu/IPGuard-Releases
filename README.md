@@ -1,8 +1,8 @@
 # IP Guard for Mac
 
-[下载与版本说明](https://github.com/Zo1Xu/IPGuard-Releases/releases)
+**[下载 IP Guard 0.2.0 · Mac 通用安装包（ZIP，2.75 MB）](https://github.com/Zo1Xu/IPGuard-Releases/releases/download/v0.2.0/IPGuard-0.2.0-macOS-universal.zip)** · [最新版本说明](https://github.com/Zo1Xu/IPGuard-Releases/releases/latest)
 
-适用于 macOS 14 或更高版本，支持 Apple 芯片和 Intel。下载 Release 附件中以 `-macOS-universal.zip` 结尾的文件，解压并将 **IP Guard.app** 拖入「应用程序」。`appcast.xml` 供应用检查更新使用。
+适用于 macOS 14 或更高版本，支持 Apple 芯片和 Intel。点击上方链接下载安装包，解压后将 **IP Guard.app** 拖入「应用程序」。只需下载这一个 ZIP 文件。
 
 ## 首次安装
 
